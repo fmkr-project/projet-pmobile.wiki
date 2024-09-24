@@ -1,0 +1,5 @@
+Bonjour, je m'appele Léo Pelazza. Bien que je n'ai jamais effectué de developpement mobile, j'ai déjà effectué un stage en developpement web avec HTML et CSS sur la création d'un site. Hormis cette expérience, j'ai aussi étudié le developpement de jeux vidéos sur Unity, donc je connais aussi le language CSharp et le principe de language objet.
+J'espere que ce projet me permettra d'apprendre et de comprendre plus de languages afin de savoir mieux coder et être capable de coder une application mobile fonctionnelle et esthétique.
+Mon moyen de communcation préférée est Discord. Je regarde mes mails des fois. Bien que je préfère les réunions en présentiel et que je ne suis pas loin de l'école ( 10 minutes de marche ), je suis totalement disponible dans le cadre de réunion à distance.
+Enfin, je préfère être proactif dans le travail en équipe pour ne pas paresser et que quelqu'un vérifie que cela ne se produise pas. Cepandant je trouve qu'il est mieux de ne pas avoir de chef et de discuter et se donner des tâches ensembles. Cependant, je ne suis pas un bon orateur et préfère uniquement travailler sur un projet, pas le présenter.
+   
