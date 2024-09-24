@@ -1,1 +1,5 @@
-TODO
+Bonjour, je suis Ugo Thay, je n'ai aucune expérience en développement mobile (même si j'ai fait un peu de développement avec C# et .NET, qui peuvent être utilisés pour cela) mais j'ai une maîtrise solide de langages pouvant aussi être utilisés dans notre projet : Python, Caml, SQL...
+
+En se lançant dans un projet de cette ampleur, je compte découvrir le monde de la programmation mobile par l'exemple, mais aussi découvrir le langage Kotlin qui est à mon goût une élégante combinaison de Java et C# (en mieux).
+
+Comme mes camarades, je suis le plus souvent disponible sur Discord, un peu moins par courriel (moins rapide), ou bien directement sur GitHub. En ce qui concerne le travail en équipe, je peux démarrer très rapidement mes projets mais j'ai tendance à le laisser de côté une fois le projet un peu plus avancé.
