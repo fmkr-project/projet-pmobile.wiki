@@ -1,0 +1,8 @@
+Bonjour, je suis Grégoire Cabioch,
+J'ai déja effectué un stage il y a deux ans sur du développement logiciel pour le réseau bancaire SWIFT en utilisant Kotlin et Maven. Bien que cela ne soit pas du développement mobile, j'ai déjà un peu de connaissance avec l'intégration continue via ces deux langages. A part ce stage, je n'ai néanmoins pas plus approfondi mes connaissances dans ce domaine, donc je ne connais que peu de librairies marchant avec Kotlin.
+
+Dans ce projet, j'aimerais découvrir comment marche la programmation mobile en développant mon projet de zero avec mes camarades, pour pouvoir en comprendre le fonctionnement dans son intégralité. Mon objectif est donc d'avoir à la fin une application fonctionnelle même si me connaissant, je ne sais pas si elle sera très esthétique (préférant les fonctionnalités à l'esthétique).
+
+J'aime bien utiliser Discord pour discuter, mais je regarde régulièrement mes mails (même si je n'ai toujours pas relié ma boite UQAC a ma boite personnelle). Etant donné que j'habite assez loin du campus, je préfère effectuer mes réunions à distance, mais si le besoin est présent, je peux venir en présentiel.
+
+De par mon expérience en école de management, j'aime bien avoir une vision globale du projet, et essayer d'organiser le tout pour que chaque partie avance bien, ce qui peut peut-être un peu agacer mes coéquipiers. Je ne pense pas être le meilleur en développement, mais j'aime bien quand les choses avancent et je suis capable de m'y mettre à fond (parfois trop) pour finir quelque chose.
