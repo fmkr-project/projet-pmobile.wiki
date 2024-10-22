@@ -1,0 +1,1 @@
+L'application a été testée sur un appareil virtuel (1080x2400) dans Android Studio Koala 2024.1.1 patch 2, faisant fonctionner Android 15.
