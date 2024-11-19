@@ -7,7 +7,7 @@ Nous cherchons à tester le bon fonctionnement du système de combat (+ fuite), 
 - Le joueur peut visualiser sa nouvelle créature dans la collection : regarder son sprite, lire sa description, regarder combien d'exemplaires de cette créature il a rencontré / capturé durant la partie.
 
 Questions de feedback :
-- Voulez-vous effectuer un swipe pour naviguer entre les pages ?
+- Voulez-vous effectuer un swipe pour naviguer entre les menus ?
 - Que voulez-vous voir dans le menu de statistiques / du joueur ?
 - Que pensez-vous de la logique de combat ?
 - Pensez-vous que le jeu est ergonomique ?
