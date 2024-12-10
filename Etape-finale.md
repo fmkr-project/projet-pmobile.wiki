@@ -20,7 +20,13 @@ Retours sur les tests d'utilisabilités
 
 Au travers de nos tests d'utilisabilités, nous avons retenu que l'équilibrage était une part très importante de notre gameplay. Comme lors de ceux-ci, nous avions du boosté artificiellement nos équipes pour permettre aux testeurs de jouer, nous avons pu imaginer les difficultés relatives à mettre en place et c'est ce que nous avons fait.
 Nous avons pu aussi voir que les combats n'étaient pas aussi compréhensibles que nous le pensions, nous avons essayé d'y ajouter des indications pour faciliter cette compréhensions.
-Nous avions demandé si en termes d'ergonomie, un swipe entre les pages pourrait être intéressant. Au vu des résultats de notre questionnaire, nous n'avons pas trouvé cela urgent, et nous avons remis à plus tard cette fonctionnalité
+Nous a
+![Logique Combat](https://github.com/user-attachments/assets/37218c5c-dcde-48d4-bfdd-78dcd5575523)
+vions demandé si en termes d'ergonomie, un swipe entre les pages pourrait être intéressant. Au vu des résultats de notre questionnaire, nous n'avons pas trouvé
+![Swipe Menu](https://github.com/user-attachments/assets/0a0f7bfc-17f4-4601-9f5e-fc123e513554)
+ cela urgent, et nous avons remis à plus tard cette fonctionnalité
 
 
-![Ergonomie d'utilisation](https://github.com/user-attachments/assets/fba50867-cc92-4b5a-8fdf-8cc2ef3bc98f)
+![Ergonomie d'utilisati
+![Courbe Difficulté](https://github.com/user-attachments/assets/034a40f9-cbb3-4269-8443-4fdb961d6051)
+on](https://github.com/user-attachments/assets/fba50867-cc92-4b5a-8fdf-8cc2ef3bc98f)
