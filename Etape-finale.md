@@ -3,7 +3,7 @@ Dans notre projet, nous avons a ce jour implémenté une partie conséquente de 
 Notre jeu se basant sur la distance parcourue par l'utilisateur, nous avons implémenté un podomètre interne pour calculer le trajet effectué par le joueur.
 Nous avons par ailleurs toute la logique de notre jeu de créée : 
 - un menu d'exploration qui nous montre les créatures que nous pouvons rencontrer si on effectue la distance demandée, distancée calculée à partir d'une séquence de fibonnaci avec un peu de randomisation des valeurs. Ces creatures ont également differentes probabilités d'apparaitre selon leur niveau de rareté, avec en bonus au bout de 10km (distance à parcourir par jour recommandée par le medical) une créature légendaire.
-- un menu de statistiques du joueur qui sauvegarde certaines données potentiellement intéressantes pour le joueur
+- un menu de statistiques du joueur qui sauvegarde certaines données potentiellement intéressantes pour le joueur : nous avons d'ailleurs pu en rajouter grâce aux suggestions des tests
 - un menu de collection qui permet de voir l'ensemble des créatures que l'on a pu capturer durant l'utilisation de l'application avec plus d'une trentaine de créatures différentes disponibles, aux images low poly drôles 
 - un menu d'équipe permettant la sélection des créatures à utiliser lors de combats contre l'IA (point suivant) et permettant de voir dans quelle condition ils sont
 - une pop-up de combat qui s'active lorsqu'on clique sur une créature dépassée, et un combat simple pour la capturer, avec des dégats calculés sur l'ennemi, mais également sur les créatures alliées
@@ -19,14 +19,13 @@ Les potentielles voies d'amélioration :
 Retours sur les tests d'utilisabilités
 
 Au travers de nos tests d'utilisabilités, nous avons retenu que l'équilibrage était une part très importante de notre gameplay. Comme lors de ceux-ci, nous avions du boosté artificiellement nos équipes pour permettre aux testeurs de jouer, nous avons pu imaginer les difficultés relatives à mettre en place et c'est ce que nous avons fait.
+
+![Courbe Difficulté](https://github.com/user-attachments/assets/4bebaf40-7799-474a-974e-c91fa4835fe2)
+
 Nous avons pu aussi voir que les combats n'étaient pas aussi compréhensibles que nous le pensions, nous avons essayé d'y ajouter des indications pour faciliter cette compréhensions.
-Nous a
-![Logique Combat](https://github.com/user-attachments/assets/37218c5c-dcde-48d4-bfdd-78dcd5575523)
-vions demandé si en termes d'ergonomie, un swipe entre les pages pourrait être intéressant. Au vu des résultats de notre questionnaire, nous n'avons pas trouvé
-![Swipe Menu](https://github.com/user-attachments/assets/0a0f7bfc-17f4-4601-9f5e-fc123e513554)
- cela urgent, et nous avons remis à plus tard cette fonctionnalité
+![Logique Combat](https://github.com/user-attachments/assets/22cfab15-fcff-47fc-b431-6984aa0e7e0b)
+Nous avions demandé si en termes d'ergonomie, un swipe entre les pages pourrait être intéressant. Au vu des résultats de notre questionnaire, nous n'avons pas trouvé cela urgent, et nous avons remis à plus tard cette fonctionnalité
+![Ergonomie d'utilisation](https://github.com/user-attachments/assets/da7b032d-0e26-4d3a-9c60-c5df94cb90cb)
+![Swipe Menu](https://github.com/user-attachments/assets/4ace1384-e579-472b-830d-446b0e54d4b9)
 
 
-![Ergonomie d'utilisati
-![Courbe Difficulté](https://github.com/user-attachments/assets/034a40f9-cbb3-4269-8443-4fdb961d6051)
-on](https://github.com/user-attachments/assets/fba50867-cc92-4b5a-8fdf-8cc2ef3bc98f)
